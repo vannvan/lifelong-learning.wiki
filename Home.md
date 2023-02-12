@@ -1,1 +1,1 @@
-Welcome to the lifelong-learning wiki!
+用产品的思维迭代、重构自己的认知，清醒的面对已知的和未知的世界！
